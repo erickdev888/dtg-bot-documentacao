@@ -1,0 +1,1983 @@
+{
+  "revisao": "18/12/2026",
+  "commands": [
+    {
+      "name": "abrir",
+      "description": "Abre manualmente um novo X-Treino.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "modalidade",
+          "description": "Escolha Kaizen ou Mush.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "admin-servidor",
+      "description": "Central de categorias, canais, cargos e permissoes",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "ajuda",
+      "description": "Exibe o painel de ajuda da DTG.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "apostar",
+      "description": "Aposte suas DetoCoins e tente dobrar seus ganhos.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "valor",
+          "description": "Quantidade de DetoCoins que deseja apostar.",
+          "type": 4,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ban",
+      "description": "Bane um membro do servidor.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que será banido.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo do banimento.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "bolsa",
+      "description": "Bolsa DTG: operações temporizadas usando DetoCoins",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "painel",
+          "description": "Gráfico de preços (atualização a cada 5s)",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "ativo",
+              "description": "Criptomoeda de referência",
+              "type": 3,
+              "required": false,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "comprar",
+          "description": "Prever ALTA por 1 ou 2 minutos",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "ativo",
+              "description": "Criptomoeda de referência",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "valor",
+              "description": "Aposta de 100 a 20.000 DC",
+              "type": 4,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "senha",
+              "description": "Senha de transação",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "vender",
+          "description": "Prever QUEDA por 1 ou 2 minutos",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "ativo",
+              "description": "Criptomoeda de referência",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "valor",
+              "description": "Aposta de 100 a 20.000 DC",
+              "type": 4,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "senha",
+              "description": "Senha de transação",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "carteira",
+          "description": "Ver saldo da bolsa e resultados de operações",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "calls",
+      "description": "Gerenciar os geradores de calls temporárias da DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "painel",
+          "description": "Abrir o painel de calls temporárias",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "censor",
+      "description": "Central de moderação DTG",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "cleanban",
+      "description": "Bane um membro e remove até 200 mensagens recentes dele.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que será banido.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo do banimento.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "clear",
+      "description": "Apaga mensagens recentes do canal.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "quantidade",
+          "description": "Quantidade de mensagens para apagar.",
+          "type": 4,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "clearuser",
+      "description": "Apaga mensagens recentes de um usuário específico.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Usuário cujas mensagens serão apagadas.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "quantidade",
+          "description": "Quantidade de mensagens deste usuário para apagar.",
+          "type": 4,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "conta",
+      "description": "Abrir seu perfil bancário DTG",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "contajuridica",
+      "description": "Solicitar conta jurídica fictícia DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "empresa",
+          "description": "Nome fantasia fictício",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "atividade",
+          "description": "Atividade da empresa no servidor",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "finalidade",
+          "description": "Como pretende usar a conta",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "darcoins",
+      "description": "Adiciona DetoCoins ao saldo de um usuário.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Usuário que receberá as DetoCoins.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "quantidade",
+          "description": "Ex.: 5000, 500k, 1m ou 1b.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "delwarn",
+      "description": "Remove uma advertência pelo número do caso.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "caso",
+          "description": "Número do caso da advertência.",
+          "type": 4,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "desvincularmush",
+      "description": "Remova seu vínculo do Mush na DTG e saia da lista automática",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "diaria",
+      "description": "Resgata sua recompensa diária de DetoCoins.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "duo-protecao",
+      "description": "Painel de limites e cargos autorizados nas calls DUO da DTG",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "fechar",
+      "description": "Encerra manualmente o X-Treino ativo.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "modalidade",
+          "description": "Escolha Kaizen ou Mush.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "gartic",
+      "description": "Inicia uma partida de desenho e adivinhação.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "guias",
+      "description": "Gerenciar guias de treinamento",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "kaizen",
+      "description": "Estatísticas dos membros Kaizen da DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "stats",
+          "description": "Consultar estatísticas do Kaizen",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "membro",
+              "description": "Membro vinculado (padrão: você)",
+              "type": 6,
+              "required": false,
+              "options": []
+            },
+            {
+              "name": "nick",
+              "description": "Nick vinculado de um membro Kaizen",
+              "type": 3,
+              "required": false,
+              "options": []
+            },
+            {
+              "name": "categoria",
+              "description": "Categoria inicial",
+              "type": 3,
+              "required": false,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kaizen-auto",
+      "description": "Controlar pontuação automática segura do X-Treino Kaizen",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "ativar",
+          "description": "Ativar pontuação automática apenas para novas capturas completas",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "pausar",
+          "description": "Pausar pontuação automática sem perder o histórico",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "status",
+          "description": "Consultar estado da pontuação automática",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "kaizen-observador",
+      "description": "Acompanhar e revisar partidas capturadas no Kaizen",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "status",
+          "description": "Estado do observador Minecraft",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "partidas",
+          "description": "Últimas partidas capturadas",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "detalhes",
+          "description": "Conferir uma partida antes de pontuar",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID completo da partida",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "vincular",
+          "description": "Vincular um nick Minecraft a um membro DTG",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "nick",
+              "description": "Nick exato no Minecraft",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "membro",
+              "description": "Membro Discord",
+              "type": 6,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "desvincular",
+          "description": "Remover vínculo de nick",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "nick",
+              "description": "Nick Minecraft",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "descartar",
+          "description": "Invalidar uma captura encerrada sem apagar seu histórico",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID completo da captura inválida",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "motivo",
+              "description": "Por que esta partida não deve valer?",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "confirmar",
+              "description": "Confirma que a partida não deve valer pontos nem rodada?",
+              "type": 5,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "aprovar",
+          "description": "Aplicar uma partida revisada na rodada KAIZEN atual",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID completo da partida",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "confirmar",
+              "description": "Confirme após revisar /detalhes",
+              "type": 5,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "permitir_parcial",
+              "description": "Aceitar captura parcial após conferência manual",
+              "type": 5,
+              "required": false,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kaizen-painel",
+      "description": "Publicar painéis Kaizen",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "controle",
+          "description": "Publicar Central de Controle",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "canal",
+              "description": "Canal de publicação",
+              "type": 7,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "vinculos",
+          "description": "Publicar painel de vinculação",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "canal",
+              "description": "Canal de publicação",
+              "type": 7,
+              "required": true,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kick",
+      "description": "Expulsa um membro do servidor.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que será expulso.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo da expulsão.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "lock",
+      "description": "Bloqueia o canal atual para envio de mensagens.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "motivo",
+          "description": "Motivo do bloqueio.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "loja",
+      "description": "Mostra os itens disponíveis para compra com DetoCoins.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "mensagens",
+      "description": "Gerencie templates, embeds, botões e menus do DTG.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "minas",
+      "description": "Jogue o campo minado com DetoCoins.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "jogar",
+          "description": "Inicia uma partida de Minas.",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "minas",
+              "description": "Quantidade de minas no tabuleiro.",
+              "type": 4,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "aposta",
+              "description": "Quantidade de DetoCoins que deseja apostar.",
+              "type": 4,
+              "required": false,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "minha-call",
+      "description": "Gerenciar sua call temporária: nome, acesso, limite e membros",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "modlogs",
+      "description": "Mostra a ficha de moderação de um usuário.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Usuário que deseja consultar.",
+          "type": 6,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "mush-chat",
+      "description": "Ponte dos chats DTG e DTG2 com um canal Discord",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "desafio",
+          "description": "Ver a tela de verificação da conta em particular",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "conta",
+              "description": "Escolha a sessão do clã",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "configurar",
+          "description": "Escolher canal e cargo autorizado; mantém a ponte pausada",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "canal",
+              "description": "Canal de texto dedicado",
+              "type": 7,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "cargo",
+              "description": "Quem pode enviar para os dois clãs",
+              "type": 8,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "ativar",
+          "description": "Conectar as duas contas configuradas e habilitar o encaminhamento",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "pausar",
+          "description": "Desconectar a ponte e descartar a fila pendente",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "status",
+          "description": "Conferir o canal e o estado de DTG e DTG2",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "mute",
+      "description": "Silencia temporariamente um membro.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que será silenciado.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "duracao",
+          "description": "Ex.: 10m, 2h, 3d ou 1w.",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo do mute.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "pagar",
+      "description": "Transfere DetoCoins para outro usuário.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Usuário que receberá as DetoCoins.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "quantidade",
+          "description": "Quantidade de DetoCoins que deseja transferir.",
+          "type": 4,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "painel",
+      "description": "Abre o painel administrativo de treinos e eventos.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "parceria",
+      "description": "Gerencia parcerias do servidor.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "criar",
+          "description": "Abre o editor de uma nova parceria.",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "perfil",
+      "description": "Mostra seu perfil visual DTG com XP, bio, galeria e fundo.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro para visualizar (opcional)",
+          "type": 6,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "promover",
+      "description": "Promove um membro para o MUSH ou KAIZEN.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "membro",
+          "description": "Membro que será promovido.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "clan",
+          "description": "Escolha o clã.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ranking",
+      "description": "Mostra o ranking local de DetoCoins.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "reason",
+      "description": "Altera o motivo de um caso de moderação.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "caso",
+          "description": "Número do caso.",
+          "type": 4,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Novo motivo do caso.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "rebaixar",
+      "description": "Rebaixa um membro do MUSH ou KAIZEN para Membro Comum.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "membro",
+          "description": "Membro que será rebaixado.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "clan",
+          "description": "Clã atual do membro.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "recrutamento",
+      "description": "Avaliação de candidatos no DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "jogador",
+          "description": "Discord do candidato",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "nick",
+          "description": "Nick no Minecraft",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "relatorio",
+      "description": "Relatórios da DTG: membros do Mush e entradas/saídas",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "tierlist",
+          "description": "Ver membros DTG MUSH e publicar lista automática",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "membros",
+          "description": "Publicar atividade dos membros",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "clan",
+              "description": "Modalidade",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "dtg",
+          "description": "Configurar canal e imagens das entradas e saídas do clã",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "resetcoins",
+      "description": "Reseta DetoCoins de um membro ou de todos.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "alvo",
+          "description": "Escolha quem terá as moedas resetadas.",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "usuario",
+          "description": "Usuário que terá as DetoCoins resetadas.",
+          "type": 6,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "roubar",
+      "description": "Tente roubar DetoCoins de outro usuário.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Usuário que você deseja roubar.",
+          "type": 6,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "say",
+      "description": "Envia uma mensagem através do bot.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "mensagem",
+          "description": "Mensagem que o bot deverá enviar.",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "canal",
+          "description": "Canal onde a mensagem será enviada.",
+          "type": 7,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "senha",
+      "description": "Criar ou trocar sua senha de transação DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "nova",
+          "description": "Senha de 6 a 12 caracteres (letras/números)",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "atual",
+          "description": "Senha anterior, se já possuir",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "setup",
+      "description": "Cria manualmente o painel de X-Treino.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "solicitacoespj",
+      "description": "Administração de solicitações de conta jurídica",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "listar",
+          "description": "Ver solicitações pendentes",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "aprovar",
+          "description": "Aprovar solicitação",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "usuario",
+              "description": "Solicitante",
+              "type": 6,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "rejeitar",
+          "description": "Rejeitar solicitação",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "usuario",
+              "description": "Solicitante",
+              "type": 6,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "motivo",
+              "description": "Motivo da rejeição",
+              "type": 3,
+              "required": false,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sorteio",
+      "description": "Gerencia os sorteios do servidor.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "criar",
+          "description": "Abre o editor de um novo sorteio.",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "reroll",
+          "description": "Escolhe outro vencedor para um sorteio encerrado.",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID do sorteio encerrado.",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "quantidade",
+              "description": "Quantidade de novos vencedores.",
+              "type": 4,
+              "required": false,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "cancelar",
+          "description": "Cancela um sorteio ativo sem escolher vencedores.",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID do sorteio que será cancelado.",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "finalizar",
+          "description": "Finaliza um sorteio ativo imediatamente escolhendo vencedores.",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID do sorteio que será finalizado.",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "listar",
+          "description": "Lista os sorteios ativos e os últimos encerrados.",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "description": "Mostra o status atual do X-Treino.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "strike",
+      "description": "Registra e consulta strikes por evento do DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "aplicar",
+          "description": "Registra um strike",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "jogador",
+              "description": "Jogador",
+              "type": 6,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "evento",
+              "description": "Evento",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "modalidade",
+              "description": "Modalidade",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "motivo",
+              "description": "Motivo",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "historico",
+          "description": "Consulta infrações",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "jogador",
+              "description": "Jogador",
+              "type": 6,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "remover",
+          "description": "Remove um strike pelo número",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "id",
+              "description": "ID do strike",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "template",
+      "description": "Veja ou publique templates do DTG.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "listar",
+          "description": "Lista os templates disponíveis",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "previa",
+          "description": "Mostra a prévia privada do template",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "nome",
+              "description": "Nome exato do template",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "enviar",
+          "description": "Publica o template em um canal",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "nome",
+              "description": "Nome exato do template",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "canal",
+              "description": "Canal de destino",
+              "type": 7,
+              "required": true,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temprole",
+      "description": "Adiciona um cargo temporário a um membro.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que receberá o cargo.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "cargo",
+          "description": "Cargo temporário.",
+          "type": 8,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "duracao",
+          "description": "Ex.: 10m, 2h, 3d ou 1w.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ticket",
+      "description": "Gerencia o sistema de tickets.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "criar",
+          "description": "Abre o configurador para criar um painel de tickets.",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "editar",
+          "description": "Edita um painel de tickets já publicado.",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ticketatendente",
+      "description": "Mostra o desempenho completo de um atendente.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Selecione o atendente.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "periodo",
+          "description": "Escolha o período das estatísticas.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ticketavaliacoes",
+      "description": "Mostra as avaliações dos atendimentos do servidor.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "ticketlimparavaliacoes",
+      "description": "Apaga todas as avaliações de tickets deste servidor.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "ticketlogs",
+      "description": "Configura o canal de logs do sistema de tickets.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "configurar",
+          "description": "Define o canal onde os logs dos tickets serão enviados.",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "canal",
+              "description": "Canal que receberá os logs e transcripts.",
+              "type": 7,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "ver",
+          "description": "Mostra o canal de logs configurado.",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "remover",
+          "description": "Remove o canal de logs configurado.",
+          "type": 1,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ticketranking",
+      "description": "Mostra o ranking dos atendentes.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "periodo",
+          "description": "Escolha o período do ranking.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "ticketstats",
+      "description": "Mostra as estatísticas dos tickets do servidor.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "ticketusuario",
+      "description": "Mostra as estatísticas de tickets de um usuário.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Selecione o usuário.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "periodo",
+          "description": "Escolha o período das estatísticas.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "trabalhar",
+      "description": "Trabalhe para ganhar DetoCoins.",
+      "type": 1,
+      "required": false,
+      "options": []
+    },
+    {
+      "name": "transferir",
+      "description": "Transferir DetoCoins entre suas contas DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "origem",
+          "description": "Conta de origem",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "destino",
+          "description": "Conta de destino",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "valor",
+          "description": "Valor em DetoCoins",
+          "type": 4,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "senha",
+          "description": "Senha de transação",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "unban",
+      "description": "Remove o banimento de um usuário.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario_id",
+          "description": "ID do usuário que será desbanido.",
+          "type": 3,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo do desbanimento.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "unlock",
+      "description": "Desbloqueia o canal atual.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "motivo",
+          "description": "Motivo do desbloqueio.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "unmute",
+      "description": "Remove o silêncio de um membro.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que terá o mute removido.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo da remoção do mute.",
+          "type": 3,
+          "required": false,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "vincularmush",
+      "description": "Vincule seu nick do Mush para entrar na lista DTG ou DTG2",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "nick",
+          "description": "Seu nick exato no Minecraft / Mush",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "warn",
+      "description": "Aplica uma advertência em um membro.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "usuario",
+          "description": "Membro que receberá a advertência.",
+          "type": 6,
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "motivo",
+          "description": "Motivo da advertência.",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    },
+    {
+      "name": "xp",
+      "description": "XP por mensagens, calls, níveis e recompensas DTG",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "ver",
+          "description": "Ver XP e nível de um membro",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "jogador",
+              "description": "Membro (opcional)",
+              "type": 6,
+              "required": false,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "ranking",
+          "description": "Ranking ilustrado com setas: chat, voz ou total",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "tipo",
+              "description": "Qual experiência você quer ver? (padrão: total)",
+              "type": 3,
+              "required": false,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "ajuda",
+          "description": "Instruções simples para usar cada comando de XP",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "resetar",
+          "description": "Zerar XP de TODOS os membros deste servidor (admin)",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "recompensas",
+          "description": "Ver os cargos de recompensa por XP",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "configurar",
+          "description": "Abrir painel administrativo de XP",
+          "type": 1,
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "canal-texto",
+          "description": "Permitir ou remover um canal de texto do XP",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "canal",
+              "description": "Canal de texto",
+              "type": 7,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "canal-voz",
+          "description": "Permitir ou remover uma call do XP",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "canal",
+              "description": "Canal de voz",
+              "type": 7,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "modo-voz",
+          "description": "XP em calls públicas ou só nas autorizadas",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "modo",
+              "description": "Modo de calls",
+              "type": 3,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "texto-ativo",
+          "description": "Ativar ou desativar XP em chats permitidos",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "ativo",
+              "description": "Ativar XP por texto?",
+              "type": 5,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "voz-ativo",
+          "description": "Ativar ou desativar XP em calls",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "ativo",
+              "description": "Ativar XP por call?",
+              "type": 5,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "taxa-texto",
+          "description": "XP mínimo/máximo por mensagem e cooldown",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "minimo",
+              "description": "XP mínimo (1–1000)",
+              "type": 4,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "maximo",
+              "description": "XP máximo (1–1000)",
+              "type": 4,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "intervalo",
+              "description": "Segundos entre ganhos (5–3600)",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "taxa-voz",
+          "description": "XP por minuto e mínimo de humanos na call",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "por_minuto",
+              "description": "XP por minuto (1–1000)",
+              "type": 4,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "minimo_pessoas",
+              "description": "Humanos necessários (2–25)",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "recompensa-adicionar",
+          "description": "Dar cargo automaticamente ao atingir XP",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "cargo",
+              "description": "Cargo da recompensa",
+              "type": 8,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "xp",
+              "description": "XP necessário (1–1 bilhão)",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "recompensa-remover",
+          "description": "Remover uma recompensa configurada",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "xp",
+              "description": "XP necessário da recompensa",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "progressao",
+          "description": "Escolher fórmula de nível (Loritta ou DTG antigo)",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "modo",
+              "description": "Fórmula",
+              "type": 3,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "xp_por_nivel",
+              "description": "No modo linear: XP por nível (padrão 1000)",
+              "type": 4,
+              "required": false,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "estilo",
+          "description": "Empilhar cargos ou manter somente o maior",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "empilhar",
+              "description": "Manter recompensas anteriores?",
+              "type": 5,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "sincronizar",
+          "description": "Recalcular cargos de XP de um membro",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "jogador",
+              "description": "Membro para sincronizar",
+              "type": 6,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "dar",
+          "description": "Conceder XP manualmente",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "jogador",
+              "description": "Membro",
+              "type": 6,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "quantidade",
+              "description": "XP a conceder",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "remover",
+          "description": "Retirar XP manualmente",
+          "type": 1,
+          "required": false,
+          "options": [
+            {
+              "name": "jogador",
+              "description": "Membro",
+              "type": 6,
+              "required": true,
+              "options": []
+            },
+            {
+              "name": "quantidade",
+              "description": "XP a retirar",
+              "type": 4,
+              "required": true,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "xtreino-aviso",
+      "description": "Gerencia temporariamente o aviso por DM do X-Treino atual.",
+      "type": 1,
+      "required": false,
+      "options": [
+        {
+          "name": "modalidade",
+          "description": "Lista que terá o aviso personalizado",
+          "type": 3,
+          "required": true,
+          "options": []
+        }
+      ]
+    }
+  ],
+  "operations": 122
+}
